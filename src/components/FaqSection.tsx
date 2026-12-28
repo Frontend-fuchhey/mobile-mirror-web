@@ -18,7 +18,7 @@ const FAQ_ITEMS = [
   {
     question: "How are installers verified on Windows, macOS, and Linux?",
     answer:
-      "All release binaries are compiled directly from public source code in GitHub Actions with verifiable SHA-256 checksums (SHA256SUMS.txt). Because Mobile Mirror is a free community open-source project without a paid commercial certificate, Windows SmartScreen may show a one-time notice on direct browser downloads — click 'More info' → 'Run anyway', or install cleanly via PowerShell with `winget install Frontend-fuchhey.MobileMirror`. On macOS, open the app once, then go to System Settings → Privacy & Security and click 'Open Anyway'. The DMG includes READ ME FIRST.txt with the steps.",
+      "All release binaries are compiled directly from public source code in GitHub Actions with verifiable SHA-256 checksums (SHA256SUMS.txt). Because Mobile Mirror is a free community open-source project without a paid commercial certificate, Windows SmartScreen may show a one-time notice on direct browser downloads — click 'More info' → 'Run anyway'. On macOS, open the app once, then go to System Settings → Privacy & Security and click 'Open Anyway'. The DMG includes READ ME FIRST.txt with the steps.",
   },
   {
     question: "What if my device is not detected?",

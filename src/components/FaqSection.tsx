@@ -8,7 +8,7 @@ const FAQ_ITEMS = [
   {
     question: "Does Mobile Mirror work on Windows, macOS, and Linux?",
     answer:
-      "Yes. Native packages are built automatically via GitHub Actions for Windows 10/11 (MobileMirror-Setup.exe), macOS Apple Silicon (MobileMirror-macOS.dmg), and Linux x86_64 (MobileMirror-Linux-amd64.deb and MobileMirror-Linux-x86_64.tar.gz). On Linux, ensure system FFmpeg and ADB are installed (e.g. sudo apt install ffmpeg adb).",
+      "Yes. Native packages are built automatically via GitHub Actions for Windows 10/11 (MobileMirror-Setup.exe), macOS 11+ on Apple Silicon (MobileMirror-macOS.dmg) and Intel (MobileMirror-macOS-Intel.dmg), and Linux x86_64 (MobileMirror-Linux-amd64.deb and MobileMirror-Linux-x86_64.tar.gz). On Linux, ensure system FFmpeg and ADB are installed (e.g. sudo apt install ffmpeg adb).",
   },
   {
     question: "Does it support both Android and iPhone / iPad?",
@@ -18,7 +18,7 @@ const FAQ_ITEMS = [
   {
     question: "How are installers verified on Windows, macOS, and Linux?",
     answer:
-      "All release binaries are compiled directly from public source code in GitHub Actions with verifiable SHA-256 checksums (SHA256SUMS.txt). Because Mobile Mirror is a free community open-source project without a paid commercial certificate, Windows SmartScreen may show a one-time notice on direct browser downloads — click 'More info' → 'Run anyway', or install cleanly via PowerShell with `winget install Frontend-fuchhey.MobileMirror`. On macOS, run the included 'First Time Open (Bypass Gatekeeper).command' inside the DMG or right-click Mobile Mirror.app → Open.",
+      "All release binaries are compiled directly from public source code in GitHub Actions with verifiable SHA-256 checksums (SHA256SUMS.txt). Because Mobile Mirror is a free community open-source project without a paid commercial certificate, Windows SmartScreen may show a one-time notice on direct browser downloads — click 'More info' → 'Run anyway', or install cleanly via PowerShell with `winget install Frontend-fuchhey.MobileMirror`. On macOS, open the app once, then go to System Settings → Privacy & Security and click 'Open Anyway'. The DMG includes READ ME FIRST.txt with the steps.",
   },
   {
     question: "What if my device is not detected?",

@@ -111,9 +111,9 @@ const DOWNLOAD_CARDS: Array<{
   {
     id: "macos",
     title: "macOS",
-    primaryLabel: "Download for macOS",
-    packageMeta: "Apple Silicon · .dmg",
-    requirements: "macOS 13 or later (Apple Silicon M1–M4).",
+    primaryLabel: "Download for Apple Silicon",
+    packageMeta: "Apple Silicon · Intel · .dmg",
+    requirements: "macOS 11 or later. Not sure? Apple menu → About This Mac: “Chip: Apple M…” is Apple Silicon, otherwise choose Intel.",
   },
   {
     id: "windows",
@@ -127,7 +127,7 @@ const DOWNLOAD_CARDS: Array<{
     title: "Linux",
     primaryLabel: "Download .deb (Ubuntu/Debian)",
     packageMeta: "Linux x86_64 · .deb / .tar.gz",
-    requirements: "Ubuntu 22.04+, Debian, Fedora, Arch, or equivalent x86_64 Linux.",
+    requirements: "Ubuntu 22.04+, Debian 12+, Fedora, Arch, or equivalent x86_64 Linux (not ARM).",
   },
 ];
 

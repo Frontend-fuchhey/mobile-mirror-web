@@ -33,10 +33,13 @@ export const PLATFORM_DOWNLOADS: Record<PlatformId, PlatformDownloadInfo> = {
     id: "macos",
     label: "Download for macOS",
     shortLabel: "macOS",
-    osDetail: "macOS 13+ (Apple Silicon)",
+    osDetail: "macOS 11+ (Apple Silicon or Intel)",
     filename: "MobileMirror-macOS.dmg",
     packageType: ".dmg disk image",
     downloadUrl: `${RELEASES_LATEST}/MobileMirror-macOS.dmg`,
+    secondaryLabel: "Download for Intel Mac",
+    secondaryFilename: "MobileMirror-macOS-Intel.dmg",
+    secondaryUrl: `${RELEASES_LATEST}/MobileMirror-macOS-Intel.dmg`,
   },
   linux: {
     id: "linux",
@@ -54,7 +57,7 @@ export const PLATFORM_DOWNLOADS: Record<PlatformId, PlatformDownloadInfo> = {
 
 export const SITE_CONFIG = {
   name: "Mobile Mirror",
-  version: "v1.1.1",
+  version: "v1.1.3",
   githubUsername: GITHUB_USERNAME,
   repoName: REPO_NAME,
   get githubUrl() {

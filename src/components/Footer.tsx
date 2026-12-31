@@ -61,7 +61,7 @@ export function Footer() {
       <div className="border-t border-[#f0f0f0] bg-[#fafafa]">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-4 py-4 text-xs text-[#737373] sm:flex-row sm:items-center sm:px-6 lg:px-8">
           <p>
-            Open-source under the MIT License. All mirroring runs 100% locally over USB or LAN with zero telemetry.
+            Open-source under GPL-3.0-or-later. All mirroring runs 100% locally over USB or LAN with zero telemetry.
           </p>
           <p>
             Built transparently from public source via{" "}
